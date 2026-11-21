@@ -221,6 +221,17 @@
         "Andrew",
         "Nathan"
       ]
+    },
+    {
+      "date": "2026-11-21",
+      "winner": "Dad",
+      "participants": [
+        "Ben",
+        "Mom",
+        "Dad",
+        "Andrew",
+        "Nathan"
+      ]
     }
   ]
 }
