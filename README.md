@@ -128,4 +128,6 @@ Examples:
 - `Dad won tonight. Everyone played.`
 - `Ben won today, no Nathan.`
 
+Before logging a game, always confirm whether Nathan played; ask only if the report doesn’t say. Verify the saved entry, and distinguish a commit from the website going live.
+
 No website-code edit should be necessary for an ordinary game-night result.
